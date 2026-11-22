@@ -1,32 +1,30 @@
-# ERC-20 Token Standard
+# ERC-20 Learning Repository
 
-This repository is intended to house smart contracts related to the ERC-20 token standard on the Ethereum blockchain. The ERC-20 standard defines a common list of rules that fungible tokens on the Ethereum network must implement. These rules include how tokens are transferred, how transactions are approved, and how users can access data about the total supply of tokens.
+This repository is currently a documentation-only starting point for learning the ERC-20 fungible token standard on Ethereum.
 
-## What is ERC-20?
+## Current status
 
-ERC-20 (Ethereum Request for Comment 20) is a technical standard used for smart contracts on the Ethereum blockchain for implementing fungible tokens. Fungible tokens are interchangeable, meaning each token is identical to any other token of the same type. Examples include cryptocurrencies like stablecoins (e.g., USDT, USDC) or utility tokens.
+There is no Solidity contract, test suite, deployment script, or deployed token in this repository yet. Do not treat this repository as a production token implementation.
 
-## Potential Use Cases for this Repository
+## Planned learning path
 
-*   **ERC-20 Token Implementation**: Develop and deploy your own ERC-20 compliant tokens.
-*   **Learning Resource**: Provide examples and tutorials for understanding the ERC-20 standard.
-*   **Testing Environment**: A sandbox for testing interactions with ERC-20 tokens.
+1. Learn the ERC-20 interface and event requirements from the Ethereum documentation.
+2. Implement a minimal token using a maintained OpenZeppelin Contracts release.
+3. Add unit tests for transfers, approvals, allowance updates, and edge cases.
+4. Add static analysis and testnet deployment scripts.
+5. Document compiler and dependency versions, contract addresses, and verified source code only after deployment.
 
-## Technologies (Potential)
+## Suggested development stack
 
-*   **Solidity**: For writing smart contracts.
-*   **Hardhat/Truffle**: For development, testing, and deployment framework.
-*   **OpenZeppelin Contracts**: For secure and community-vetted implementations of ERC-20.
+- Solidity
+- Foundry or Hardhat
+- OpenZeppelin Contracts
+- A local EVM and a public testnet
 
-## Getting Started (Potential)
+## Security
 
-To start working with ERC-20 tokens in this repository, you would typically:
-
-1.  Install development dependencies (e.g., Node.js, npm/yarn).
-2.  Install a Solidity development environment (e.g., Hardhat).
-3.  Write and compile your smart contracts.
-4.  Deploy your contracts to an Ethereum testnet or mainnet.
+Do not deploy a token holding real value until the contract has been tested, reviewed, and independently audited. Never commit private keys, seed phrases, or deployment secrets.
 
 ## License
 
-This project is open-source and available under the [MIT License](LICENSE).
+No license has been declared yet. All rights remain with the repository owner unless a license is added.
